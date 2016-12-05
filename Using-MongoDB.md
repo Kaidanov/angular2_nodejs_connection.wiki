@@ -14,6 +14,7 @@ Mongoose - a helper to access the MongoDB
 	Ø npm install --save mongoose
 	Ø npm install mongoose-unique-validator
 
+___
 
 If you want to learn more about MongoDB and Mongoose, the following Links should be helpful:
 
