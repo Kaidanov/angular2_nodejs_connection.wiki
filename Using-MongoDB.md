@@ -13,3 +13,12 @@ In your editor terminal or command line
 Mongoose - a helper to access the MongoDB
 	Ø npm install --save mongoose
 	Ø npm install mongoose-unique-validator
+
+
+If you want to learn more about MongoDB and Mongoose, the following Links should be helpful:
+
+Official MongoDB Page: https://www.mongodb.com/
+
+Setup Instructions on Official Page (choose your OS): https://docs.mongodb.com/manual/administration/install-community/
+
+Mongoose Docs: http://mongoosejs.com/docs/guide.html
